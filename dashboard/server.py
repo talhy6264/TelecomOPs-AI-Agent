@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from storage.database import TelecomDatabase
-from automation.incident_scheduler import make_batch
+from automation.dynamic_incidents import make_batch
 
 
 STATIC_DIR = Path(__file__).resolve().parent / "static"
@@ -145,6 +145,33 @@ def read_incidents(path):
     }
 
 
+def incident_exists_for_alarm(db_path, alarm):
+    """Check whether this particular alarm has a saved incident."""
+
+    import sqlite3
+    from pathlib import Path
+
+    path = Path(db_path).resolve()
+
+    with sqlite3.connect(
+        path.as_uri() + "?mode=ro",
+        uri=True
+    ) as db:
+        row = db.execute("""
+            SELECT i.id
+            FROM incidents AS i
+            JOIN alarms AS a
+              ON a.id = i.alarm_row_id
+            WHERE a.source = ?
+              AND a.alarm_id = ?
+            LIMIT 1
+        """, (
+            alarm["source"],
+            alarm["alarm_id"]
+        )).fetchone()
+
+    return row is not None
+
 def generate_incidents(path):
     """Generate five simulated alarms using our existing processor."""
 
@@ -187,20 +214,30 @@ def generate_incidents(path):
     if len(alarms) != 5:
         raise RuntimeError("Simulator must return five alarms.")
 
-    accepted = 0
+    processed = 0
     outcomes = []
 
     for alarm in alarms:
+        existed_before = incident_exists_for_alarm(path, alarm)
         result = database.process_alarm(alarm)
+        exists_after = incident_exists_for_alarm(path, alarm)
+
+        if not existed_before and exists_after:
+            processed += 1
+
+        print(
+            "[GENERATOR]",
+            alarm["alarm_id"],
+            "created:", not existed_before and exists_after,
+            "processor_result:", repr(result),
+            flush=True
+        )
 
         status = (
             result.get("status", "UNKNOWN")
             if isinstance(result, dict)
             else "UNKNOWN"
         )
-
-        if status == "PROCESSED":
-            accepted += 1
 
         outcomes.append({
             "alarm_id": alarm["alarm_id"],
@@ -209,10 +246,10 @@ def generate_incidents(path):
 
     return {
         "requested": 5,
-        "processed": accepted,
+        "processed": processed,
         "outcomes": outcomes,
         "message": (
-            f"{accepted} of 5 simulated alarms processed. "
+            f"{processed} of 5 simulated alarms processed. "
             "AI suggestions will appear as the worker completes jobs."
         ),
     }

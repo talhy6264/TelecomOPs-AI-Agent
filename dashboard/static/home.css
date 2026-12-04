@@ -363,6 +363,17 @@ h2 { font-size: clamp(27px, 3vw, 37px); line-height: 1.2; }
   margin-bottom: 20px;
 }
 
+.auth-card .notice {
+  background: #e8f5f1;
+  color: #17695e;
+  border: 1px solid #b7dcd1;
+  padding: 11px 12px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
 .auth-security {
   margin-top: 30px;
   padding-top: 22px;
@@ -545,6 +556,12 @@ html[data-theme="dark"] .auth-card {
   background: #142438;
   color: #edf5ff;
   border-color: #2a4055;
+}
+
+html[data-theme="dark"] .auth-card .notice {
+  background: #18372f;
+  color: #b9e8d9;
+  border-color: #326b59;
 }
 
 html[data-theme="dark"] .flow-step {

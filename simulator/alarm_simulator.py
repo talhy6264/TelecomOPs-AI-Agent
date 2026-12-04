@@ -6,6 +6,12 @@ ALARM_TYPES = {
     "POWER_FAILURE",
     "LINK_DOWN",
     "HIGH_TEMPERATURE",
+    "FIBER_CUT",
+    "HIGH_LATENCY",
+    "PACKET_LOSS",
+    "BATTERY_LOW",
+    "TRANSMISSION_DEGRADED",
+    "BACKHAUL_CONGESTION",
 }
 
 SERVICE_STATES = {"OFFLINE", "DEGRADED", "OPERATIONAL"}
@@ -65,12 +71,12 @@ def validate_alarm(alarm):
             return False, f"Invalid {field}"
 
     if alarm["source"] not in {
-    "telecom_simulator",
-    "file_import",
-    "approved_nms"
-}:
-     return False, "Unsupported alarm source"
-        
+        "telecom_simulator",
+        "simulator",
+        "file_import",
+        "approved_nms",
+    }:
+        return False, "Unsupported alarm source"
 
     if alarm["alarm_type"] not in ALARM_TYPES:
         return False, "Unsupported alarm type"

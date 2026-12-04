@@ -67,6 +67,17 @@
         </div>
       {% endif %}
 
+      {% if mode == "login" and request.args.get("registered") == "pending" %}
+        <div class="notice" role="status">
+          Account created successfully.
+          Your account is awaiting administrator approval.
+        </div>
+      {% elif mode == "login" and request.args.get("status") == "pending" %}
+        <div class="notice" role="status">
+          Your account is awaiting administrator approval.
+        </div>
+      {% endif %}
+
       <form
         method="POST"
         action="{{ '/signup' if mode == 'signup' else '/login' }}"

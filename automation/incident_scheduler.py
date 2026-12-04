@@ -73,33 +73,10 @@ def verify_database(db_path):
 
 
 def make_batch():
-    """Prepare five simulated alarms with unique identifiers."""
-
-    batch = []
-    batch_id = uuid.uuid4().hex[:12]
-
-    for index, scenario in enumerate(SCENARIOS, start=1):
-        tower, alarm_type, state, subscribers = scenario
-
-        alarm = generate_alarm()
-
-        alarm["alarm_id"] = (
-            f"SIM-{batch_id}-{index:02d}"
-        )
-        alarm["source"] = "telecom_simulator"
-        alarm["tower_id"] = tower
-        alarm["timestamp"] = datetime.now(
-            timezone.utc
-        ).isoformat()
-        alarm["alarm_type"] = alarm_type
-        alarm["alarm_status"] = "RAISED"
-        alarm["service_state"] = state
-        alarm["duration_minutes"] = 12
-        alarm["impacted_subscribers"] = subscribers
-
-        batch.append(alarm)
-
-    return batch
+    from simulator.dynamic_alarm_generator import (
+        make_dynamic_batch,
+    )
+    return make_dynamic_batch(count=5)
 
 
 def run_batch(database):

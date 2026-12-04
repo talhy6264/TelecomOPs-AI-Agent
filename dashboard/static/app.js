@@ -295,7 +295,10 @@ async function generateIncidents() {
       throw new Error(result.error || "Generation failed.");
     }
 
-    showNotice(result.message);
+    showNotice(
+      result.message,
+      Number(result.processed || 0) === 0
+    );
     await refreshIncidents();
 
   } catch (error) {

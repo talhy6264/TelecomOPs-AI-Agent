@@ -19,6 +19,24 @@ from dashboard.password_reset import (
     initialize_password_reset,
 )
 
+from dashboard.acess_control import (
+    initialize_rbac,
+    current_account,
+    get_account,
+    permission_allowed,
+)
+
+from dashboard.n8n_events import notify_n8n_async
+
+from automation.incident_scheduler import make_batch
+
+from flask import render_template, request, redirect, url_for
+from dashboard.acess_control import (
+    list_accounts,
+    update_account,
+    current_account,
+)
+
 import os
 import re
 import secrets
@@ -88,6 +106,54 @@ app = Flask(
 app.register_blueprint(reset_bp)
 app.register_blueprint(notification_api)
 
+
+@app.before_request
+def enforce_noc_permissions():
+    path = request.path
+
+    if path.startswith("/api/automation/"):
+        return None
+
+    permission = None
+
+    if path == "/operations":
+        permission = "view_noc"
+    elif path == "/api/incidents":
+        permission = "view_noc"
+    elif path == "/api/worker/status":
+        permission = "view_noc"
+    elif path == "/api/generate":
+        permission = "generate"
+    elif path == "/api/analysis/process-pending":
+        permission = "analyze"
+    elif path == "/admin" or path.startswith("/admin/"):
+        permission = "manage_users"
+    elif path.startswith("/api/"):
+        return jsonify({
+            "error": "API route not authorized"
+        }), 403
+
+    if permission is None:
+        return None
+
+    user = current_account()
+
+    if user is None:
+        if path.startswith("/api/"):
+            return jsonify({
+                "error": "Authentication required"
+            }), 401
+
+        return redirect(url_for("login_page"))
+
+    if not permission_allowed(user, permission):
+        if path.startswith("/api/"):
+            return jsonify({
+                "error": "Permission denied"
+            }), 403
+
+        abort(403)
+
 app.secret_key = get_session_secret()
 
 app.config.update(
@@ -116,6 +182,7 @@ def connect_accounts():
 
 
 def initialize_accounts():
+    initialize_rbac()
     initialize_notifications()
 
     """Create the local account table if it does not exist."""
@@ -222,20 +289,15 @@ def check_csrf():
 def establish_session(user_id):
     """Create a login session and start the AI worker."""
 
+    account = get_account(user_id)
+
+    if account is None or not account["is_approved"]:
+        raise PermissionError("Account is not approved.")
+
     session.clear()
     session.permanent = True
     session["user_id"] = user_id
-
-    with closing(connect_accounts()) as db:
-        row = db.execute(
-            "SELECT auth_version FROM local_users WHERE id = ?",
-            (user_id,)
-        ).fetchone()
-
-    if row is None:
-        raise ValueError("Account no longer exists.")
-
-    session["auth_version"] = row[0]
+    session["auth_version"] = account["auth_version"]
     session["csrf"] = secrets.token_urlsafe(32)
 
     # Start the existing AI worker automatically.
@@ -365,7 +427,7 @@ def signup_page():
             try:
                 with closing(connect_accounts()) as db:
                     with db:
-                        cursor = db.execute(
+                        db.execute(
                             """
                             INSERT INTO local_users (
                                 full_name,
@@ -377,11 +439,9 @@ def signup_page():
                             (name, email, password_hash)
                         )
 
-                        user_id = cursor.lastrowid
-
-                establish_session(user_id)
-
-                return redirect(url_for("operations"))
+                return redirect(
+                    url_for("login_page", registered="pending")
+                )
 
             except sqlite3.IntegrityError:
                 error = "An account with this email already exists."
@@ -502,7 +562,18 @@ def login_page():
                 with attempt_lock:
                     login_attempts.pop(key, None)
 
-                establish_session(user["id"])
+                user_id = user["id"]
+                account = get_account(user_id)
+
+                if account is None:
+                    return redirect(url_for("login_page"))
+
+                if not account["is_approved"]:
+                    return redirect(
+                        url_for("login_page", status="pending")
+                    )
+
+                establish_session(user_id)
                 return redirect(url_for("operations"))
 
             record_failed_login(key)
@@ -641,10 +712,23 @@ def generate_api():
         result = generate_incidents(DATABASE_PATH)
         worker = start_ai_worker(DATABASE_PATH) 
         result["worker"] = worker
-        result["message"] = (
-               f"{result['processed']} simulated alarms submitted. "
-               "Eligible AI jobs will be processed automatically."
+        accepted = int(result.get("processed", 0))
+        notify_n8n_async(
+            event="INCIDENTS_GENERATED",
+            count=accepted,
         )
+        processed = result.get("processed", 0)
+
+        if processed > 0:
+            result["message"] = (
+                f"{processed} simulated incidents saved successfully. "
+                "Eligible AI jobs will be processed automatically."
+            )
+        else:
+            result["message"] = (
+                "No new incidents were saved. "
+                "Check the incident-processing results and server logs."
+            )
         return jsonify(result)
 
     except Exception:
@@ -669,6 +753,53 @@ def logout():
 
     return redirect(url_for("homepage"))
 
+
+@app.get("/admin")
+@login_required
+def admin_dashboard():
+    actor = current_account()
+
+    # The before_request guard also checks access.
+    if not actor or actor["role"] not in ("OWNER", "ADMIN"):
+        return "Access denied.", 403
+
+    return render_template(
+        "admin.html",
+        users=list_accounts(),
+        actor=actor,
+        csrf=csrf_token(),
+    )
+
+
+@app.post("/admin/users/<int:user_id>")
+@login_required
+def admin_update_user(user_id):
+    # Keep the application's existing CSRF validation.
+    check_csrf()
+
+    actor = current_account()
+
+    if not actor or actor["role"] not in ("OWNER", "ADMIN"):
+        return "Access denied.", 403
+
+    role = request.form.get("role", "VIEWER")
+    approved = request.form.get("approved") == "1"
+
+    try:
+        update_account(
+            actor=actor,
+            target_id=user_id,
+            role=role,
+            approved=approved,
+        )
+
+    except PermissionError:
+        return "You cannot modify this account.", 403
+
+    except ValueError:
+        return "Invalid account update.", 400
+
+    return redirect(url_for("admin_dashboard"))
 
 # ---------------- START APPLICATION ----------------
 
