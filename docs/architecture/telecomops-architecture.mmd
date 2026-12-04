@@ -1,0 +1,23 @@
+flowchart TD
+    S[Telecom Alarm Simulator] --> I[Validation and Normalization]
+    X[JSON / CSV / Approved Monitoring API] --> I
+    I --> P[Severity and Incident Processor]
+    P --> DB[(SQLite: Alarms and Incidents)]
+    DB --> Q[(Durable AI Analysis Queue)]
+    Q --> W[Background AI Worker]
+    W --> O[Ollama: Qwen3 1.7B]
+    O --> R[(SQLite: AI Suggestions and Job State)]
+    DB --> F[Flask NOC Dashboard]
+    R --> F
+    U[Authenticated NOC User] --> F
+    F -->|Generate Simulated Incidents| S
+    F -->|Request Pending Analysis| Q
+    DB -.-> N[n8n Scheduled Workflow - integration under verification]
+    R -.-> N
+    N -.-> G[Gmail Alert Digest - integration under verification]
+    classDef main fill:#15334b,stroke:#30c7b5,color:#fff
+    classDef store fill:#e9f7f4,stroke:#1b8979,color:#17333b
+    classDef pending fill:#fff4df,stroke:#d5a146,color:#6c4b14
+    class S,I,P,W,O,F,U main
+    class DB,Q,R store
+    class N,G pending
