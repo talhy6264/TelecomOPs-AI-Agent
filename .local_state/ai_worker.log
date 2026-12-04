@@ -1,0 +1,5002 @@
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+Analyzing: INC-000066
+AI suggestions saved: INC-000066
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch on the tower",
+    "Confirm if the tower is receiving power from the main grid",
+    "Review the logs from telecom_simulator for any error messages",
+    "Check if the tower's power cable is properly connected"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000067
+AI suggestions saved: INC-000067
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and service state",
+    "Review alarm logs for additional details",
+    "Confirm if any external factors may have impacted the link",
+    "Validate if any maintenance or configuration changes occurred around the time of the incident"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000068
+AI suggestions saved: INC-000068
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any anomalies in the telecom_simulator logs",
+    "Confirm if the tower's power source is correctly configured",
+    "Review the tower's status and service state",
+    "Inspect the tower's physical components for any visible damage"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000069
+AI suggestions saved: INC-000069
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and link health indicators",
+    "Review simulator logs for event triggering conditions",
+    "Confirm if any simulated faults are being triggered",
+    "Validate if any real-time network monitoring tools are reporting similar issues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000070
+AI suggestions saved: INC-000070
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Inspect the power supply and wiring of the tower for any visible damage or faults",
+    "Verify the status of the power switch and circuit breaker associated with the tower",
+    "Check the status of the power meter and voltage levels at the tower",
+    "Review the logs from the telecom simulator for any anomalies or errors related to the power failure",
+    "Confirm the status of the tower's communication equipment and ensure all components are functioning properly"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000071
+AI suggestions saved: INC-000071
+{
+  "probable_cause": "Power failure in the tower due to electrical fault or external interference",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify the power supply to the tower using a multimeter or power meter",
+    "Check for any faults in the electrical wiring or circuit breakers",
+    "Inspect the tower for signs of physical damage or debris that may have caused the failure",
+    "Review the tower's maintenance logs for any recent issues or repairs",
+    "Confirm the status of the power grid and any nearby electrical equipment"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000072
+AI suggestions saved: INC-000072
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and link health in telecom simulator",
+    "Review alarm logs for any anomalies or errors",
+    "Confirm if any real network issues are reported",
+    "Validate if any subscribers are experiencing service disruptions"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000073
+AI suggestions saved: INC-000073
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for any anomalies",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service state"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000074
+AI suggestions saved: INC-000074
+{
+  "probable_cause": "Simulated link down event caused by telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and link health in telecom_simulator",
+    "Review alarm logs for any anomalies or errors",
+    "Confirm if any manual interventions occurred in telecom_simulator",
+    "Validate if any external factors could have caused the link down"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000075
+AI suggestions saved: INC-000075
+{
+  "probable_cause": "Power failure in the tower due to internal fault or external interference",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower using multimeter or power meter",
+    "Check for loose connections or faulty components in the tower's electrical system",
+    "Inspect the tower's wiring and circuit breakers for any signs of damage or overheating",
+    "Confirm the status of the tower's power switch and circuit breaker",
+    "Review the tower's maintenance logs for any recent faults or repairs"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+Analyzing: INC-000076
+AI suggestions saved: INC-000076
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for detailed fault information",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000077
+AI suggestions saved: INC-000077
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for tower PK-LHR-205",
+    "Check for any anomalies in the telecom simulator logs",
+    "Confirm if the link status is correctly simulated in the simulator",
+    "Validate the alarm trigger conditions in the telecom simulator",
+    "Review the tower's operational status and configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000078
+AI suggestions saved: INC-000078
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-KHI-301",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Review logs for any anomalies or errors in the simulation",
+    "Confirm if the tower's power source is functioning properly",
+    "Validate the alarm system's response to the simulated failure"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000079
+AI suggestions saved: INC-000079
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and health indicators",
+    "Review logs for any anomalies or errors",
+    "Confirm if any manual interventions occurred on the tower",
+    "Validate if any service degradation alerts were triggered"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000080
+AI suggestions saved: INC-000080
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-FSD-401",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages related to power failure",
+    "Confirm if the tower's power switch is physically disconnected",
+    "Validate the alarm trigger conditions in the telecom_simulator"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+Analyzing: INC-000081
+AI suggestions saved: INC-000081
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check for any faults in the telecom_simulator",
+    "Confirm the status of the power switch on the tower",
+    "Review the alarm logs for any additional details",
+    "Inspect the tower for any physical damage or debris"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000082
+AI suggestions saved: INC-000082
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and service state",
+    "Review alarm logs for additional details",
+    "Confirm if any external factors may have impacted the link",
+    "Validate if any network maintenance activities occurred around the time of the incident"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000083
+AI suggestions saved: INC-000083
+{
+  "probable_cause": "Power failure in the telecom simulator due to simulated fault condition",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify the simulator's power supply status",
+    "Check the tower's power distribution system",
+    "Review the simulator's fault logging and diagnostic data",
+    "Confirm the alarm trigger conditions in the simulator",
+    "Validate the tower's power consumption metrics"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000084
+AI suggestions saved: INC-000084
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and link health",
+    "Review alarm logs for any anomalies",
+    "Confirm if simulator is running and configured correctly",
+    "Validate if any external factors could have caused the link down"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000085
+AI suggestions saved: INC-000085
+{
+  "probable_cause": "Power failure in the telecom simulator caused by a malfunction in the tower's power supply system",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify the power supply status of the tower PK-FSD-401",
+    "Check the power cable connections and circuit breakers in the tower",
+    "Review the simulator logs for any anomalies or errors related to power management",
+    "Confirm the status of the tower's power switch and any associated circuit breakers",
+    "Inspect the tower's electrical panel for any signs of damage or overheating"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+Analyzing: INC-000086
+AI suggestions saved: INC-000086
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch on the tower",
+    "Confirm if the tower is physically damaged or under maintenance",
+    "Review the alarm logs for any additional fault indications",
+    "Check the status of the telecom_simulator for any anomalies"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000087
+AI suggestions saved: INC-000087
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and health indicators",
+    "Review network traffic logs for anomalies",
+    "Validate service state transitions in the telecom simulator",
+    "Confirm if any external factors may have impacted the link"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000088
+AI suggestions saved: INC-000088
+{
+  "probable_cause": "Simulated power failure in telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for power failure simulation",
+    "Check tower power supply status and circuit breakers",
+    "Review alarm logs for additional details",
+    "Confirm if any physical power sources are disconnected",
+    "Validate power consumption metrics for the tower"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000089
+AI suggestions saved: INC-000089
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and signal quality",
+    "Review alarm logs for any anomalies",
+    "Confirm if simulator is running and configured correctly",
+    "Validate if any external factors could have caused the link down"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000090
+AI suggestions saved: INC-000090
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for detailed fault simulation data",
+    "Confirm if the tower's power source is correctly configured",
+    "Inspect the tower's electrical connections for any signs of damage or corrosion"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+Analyzing: INC-000091
+AI suggestions saved: INC-000091
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch or circuit breaker",
+    "Confirm if the tower is physically damaged or under maintenance",
+    "Review the simulator logs for any simulated fault indications",
+    "Check if the tower's power management system is functioning correctly"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000092
+AI suggestions saved: INC-000092
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and service state",
+    "Review alarm logs for additional details",
+    "Confirm if any manual interventions occurred",
+    "Validate network performance metrics"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000093
+AI suggestions saved: INC-000093
+{
+  "probable_cause": "Simulator-generated power failure",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for tower PK-KHI-301",
+    "Check power supply status for tower PK-KHI-301",
+    "Review simulator logs for any anomalies",
+    "Confirm if any power-related configurations were modified",
+    "Validate power distribution network status"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000094
+AI suggestions saved: INC-000094
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and link health",
+    "Review alarm logs for any anomalies",
+    "Validate subscriber service states",
+    "Confirm simulator source is active and functioning"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000095
+AI suggestions saved: INC-000095
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for detailed fault information",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+No pending AI jobs.
+Analyzing: INC-000002
+AI suggestions saved: INC-000002
+{
+  "probable_cause": "Simulated link down event caused by faulty simulator logic",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator logic for tower PK-ISB-102",
+    "Check for anomalies in simulated network traffic",
+    "Review alarm logs for any unexpected events",
+    "Validate service state transitions in telecom simulator",
+    "Confirm if any simulated faults are being triggered"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000003
+AI suggestions saved: INC-000003
+{
+  "probable_cause": "Simulated link down event caused by faulty simulator logic",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator logic for link down events",
+    "Check for anomalies in simulated network traffic",
+    "Review logs for any unexpected behavior in the telecom simulator",
+    "Validate alarm thresholds and trigger conditions",
+    "Confirm if any simulated faults are being correctly reported"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000004
+AI suggestions saved: INC-000004
+{
+  "probable_cause": "High temperature in tower due to simulated environmental conditions",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify tower temperature readings from telemetry sources",
+    "Check for any abnormal thermal signatures in the tower",
+    "Review historical temperature data for similar events",
+    "Confirm if the simulator is correctly modeling environmental conditions",
+    "Inspect tower components for potential thermal dissipation issues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000005
+AI suggestions saved: INC-000005
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the telecom_simulator",
+    "Confirm if the tower's power source is stable",
+    "Review the alarm logs for additional details",
+    "Inspect the tower's electrical connections"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000006
+AI suggestions saved: INC-000006
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages or warnings",
+    "Confirm if the tower's power switch is physically off",
+    "Validate the alarm system's response to power failure"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000007
+AI suggestions saved: INC-000007
+{
+  "probable_cause": "Power supply failure in the tower",
+  "confidence": "MEDIUM",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Inspect the tower for physical damage or debris",
+    "Confirm the status of the power switch or breaker",
+    "Review the alarm logs for any additional clues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000008
+AI suggestions saved: INC-000008
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for any simulated faults",
+    "Confirm the status of the tower's power switch",
+    "Inspect the tower's electrical connections for any signs of damage"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000009
+AI suggestions saved: INC-000009
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch or circuit breaker",
+    "Confirm if the tower is physically damaged or under maintenance",
+    "Review the simulator logs for any simulated fault indications",
+    "Check the status of the service and network connectivity"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000010
+AI suggestions saved: INC-000010
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically off",
+    "Review logs from telecom_simulator for detailed fault simulation",
+    "Check if any other systems are reporting similar power issues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000011
+AI suggestions saved: INC-000011
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Review logs for any anomalies or errors in the simulation process",
+    "Confirm if the tower's power source is physically disconnected",
+    "Validate the alarm system's response to power failure events"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000012
+AI suggestions saved: INC-000012
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically off",
+    "Review logs from telecom_simulator for detailed failure simulation",
+    "Check if any other systems are affected and report to relevant teams"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000013
+AI suggestions saved: INC-000013
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify the power supply to the tower",
+    "Check the status of the main switch or circuit breaker",
+    "Inspect the wiring for any signs of damage or corrosion",
+    "Test the power meter or voltage monitor for the tower",
+    "Review the tower's maintenance logs for any recent issues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000014
+AI suggestions saved: INC-000014
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages related to power failure",
+    "Confirm if the tower's power source is physically disconnected",
+    "Validate the alarm system's response to power failure events"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000015
+AI suggestions saved: INC-000015
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check for any faults in the telecom_simulator",
+    "Review the alarm logs for additional details",
+    "Confirm if the tower's power source is correctly configured",
+    "Inspect the tower's electrical connections for any issues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000016
+AI suggestions saved: INC-000016
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is in the OFFLINE state",
+    "Review logs from telecom_simulator for detailed fault simulation",
+    "Validate if any hardware components in the tower are showing signs of failure"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000017
+AI suggestions saved: INC-000017
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages or warnings",
+    "Confirm if the tower's power source is physically disconnected",
+    "Validate the alarm system's response to power failure events"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000018
+AI suggestions saved: INC-000018
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically off",
+    "Review logs from telecom_simulator for detailed fault simulation",
+    "Check if any other systems are reporting similar power issues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000019
+AI suggestions saved: INC-000019
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages or warnings",
+    "Confirm if the tower's power source is physically disconnected",
+    "Validate the alarm system's response to power failure simulation"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000020
+AI suggestions saved: INC-000020
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for any anomalies",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000021
+AI suggestions saved: INC-000021
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Inspect wiring for damage or loose connections",
+    "Check the status of the power switch or breaker",
+    "Review the tower's maintenance logs for any recent issues",
+    "Confirm if the tower's power source is from a reliable vendor"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000022
+AI suggestions saved: INC-000022
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically off",
+    "Review logs from telecom_simulator for detailed fault simulation",
+    "Validate if tower's power distribution system is functioning correctly"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000023
+AI suggestions saved: INC-000023
+{
+  "probable_cause": "Power supply failure in the tower",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of the tower",
+    "Check for any faults in the electrical system",
+    "Inspect the tower for physical damage or debris",
+    "Confirm if the power switch is turned on",
+    "Review the alarm logs for any additional details"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000024
+AI suggestions saved: INC-000024
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages related to power failure",
+    "Confirm if the tower's power switch is physically disconnected",
+    "Validate if the tower's power source is correctly routed and monitored"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000025
+AI suggestions saved: INC-000025
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages or simulation triggers",
+    "Confirm if the tower's power switch is physically disconnected",
+    "Validate the alarm system's response to simulated faults"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000026
+AI suggestions saved: INC-000026
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically disconnected",
+    "Review logs from telecom_simulator for detailed failure simulation",
+    "Check if any other alarms are raised simultaneously"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000027
+AI suggestions saved: INC-000027
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch on the tower",
+    "Confirm if the tower is receiving power from the main grid",
+    "Review the logs from the telecom_simulator for any error messages",
+    "Check if the tower's power cable is properly connected"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000028
+AI suggestions saved: INC-000028
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check for loose connections or damaged cables",
+    "Inspect the tower for any signs of physical damage",
+    "Review the power consumption patterns of the tower",
+    "Confirm if the tower's power management system is functioning correctly"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000029
+AI suggestions saved: INC-000029
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for any anomalies",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000030
+AI suggestions saved: INC-000030
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically disconnected",
+    "Review logs from telecom_simulator for detailed failure simulation",
+    "Validate if power distribution system is functioning normally"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000031
+AI suggestions saved: INC-000031
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages or warnings",
+    "Confirm if the tower's power source is physically disconnected",
+    "Validate the alarm system's response to power failure events"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000032
+AI suggestions saved: INC-000032
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically off",
+    "Review logs from telecom_simulator for detailed failure information",
+    "Validate if any external power sources are disconnected"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000033
+AI suggestions saved: INC-000033
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages or warnings",
+    "Confirm if the alarm system is correctly reporting the power failure",
+    "Inspect the tower's physical power sources and connections"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000034
+AI suggestions saved: INC-000034
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for detailed fault simulation data",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000035
+AI suggestions saved: INC-000035
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for any anomalies",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000036
+AI suggestions saved: INC-000036
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for detailed fault simulation data",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000037
+AI suggestions saved: INC-000037
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Review logs for any anomalies or errors in the simulation",
+    "Confirm if the alarm system is correctly configured to trigger on power failure",
+    "Inspect the tower's physical components for any visible damage or faults"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000038
+AI suggestions saved: INC-000038
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is physically off",
+    "Review logs from telecom_simulator for detailed failure simulation",
+    "Check if any external power sources are disconnected"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000039
+AI suggestions saved: INC-000039
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower using multimeter or power analyzer",
+    "Inspect wiring and connectors for damage or corrosion",
+    "Check the status of the main power switch and circuit breakers",
+    "Review the tower's maintenance logs for any recent issues",
+    "Confirm if the tower's power management system is functioning correctly"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000040
+AI suggestions saved: INC-000040
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-ISB-102",
+    "Check for any faults in the telecom_simulator",
+    "Review the alarm logs for additional details",
+    "Confirm if the tower's power source is correctly configured",
+    "Inspect the tower's electrical connections for any issues"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000041
+AI suggestions saved: INC-000041
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for detailed fault simulation data",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000042
+AI suggestions saved: INC-000042
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the power distribution system",
+    "Review the simulator logs for detailed fault simulation data",
+    "Confirm if the tower's power source is correctly configured",
+    "Validate the tower's status and service configuration"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000043
+AI suggestions saved: INC-000043
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status to the tower",
+    "Check for any faults in the telecom_simulator",
+    "Confirm if the tower's power source is correctly configured",
+    "Review the tower's maintenance logs for any recent issues",
+    "Validate the alarm trigger mechanism in the telecom_simulator"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000044
+AI suggestions saved: INC-000044
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify the power supply to the tower",
+    "Check the status of the main switch and circuit breakers",
+    "Inspect the wiring and connections for any visible damage",
+    "Confirm the status of the power distribution unit (PDU)",
+    "Review the alarm logs for any additional details"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000045
+AI suggestions saved: INC-000045
+{
+  "probable_cause": "File import error causing link down",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify file import logs for errors",
+    "Check tower status and service state",
+    "Review network traffic logs for anomalies",
+    "Confirm if any external systems are impacted",
+    "Validate alarm trigger conditions"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+Analyzing: INC-000096
+AI suggestions saved: INC-000096
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch or circuit breaker",
+    "Confirm the integrity of the power cable and wiring",
+    "Inspect the tower for any physical damage or debris",
+    "Review the alarm logs for any additional details"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000097
+AI suggestions saved: INC-000097
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and service state",
+    "Review alarm logs for additional details",
+    "Confirm if any real network issues are present",
+    "Validate if any manual interventions occurred"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000098
+AI suggestions saved: INC-000098
+{
+  "probable_cause": "Power failure in the telecom simulator due to simulated fault",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify the simulator's power supply status",
+    "Check the tower's power distribution system",
+    "Review the simulator's fault logging and diagnostics",
+    "Confirm the tower's power status and circuit breaker status",
+    "Inspect the tower's power cable connections and wiring"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000099
+AI suggestions saved: INC-000099
+{
+  "probable_cause": "Simulated link down due to faulty model or incorrect configuration",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for tower PK-RWP-110",
+    "Check for any anomalies in the simulated network model",
+    "Review the alarm logs for additional details",
+    "Validate the tower's operational status and configuration",
+    "Confirm if any manual interventions occurred prior to the alarm"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000100
+AI suggestions saved: INC-000100
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-FSD-401",
+    "Check if telecom_simulator is correctly configured to simulate power failure",
+    "Review logs from telecom_simulator for any error messages or warnings",
+    "Confirm if the tower's power switch is physically disconnected",
+    "Validate the alarm system's response to power failure events"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+Analyzing: INC-000101
+AI suggestions saved: INC-000101
+{
+  "probable_cause": "Power supply failure in the tower",
+  "confidence": "MEDIUM",
+  "recommended_checks": [
+    "Verify power supply status of the tower",
+    "Check for any faults in the electrical circuit",
+    "Inspect the power distribution panel for anomalies",
+    "Confirm the status of the power switch",
+    "Review the tower's maintenance logs"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000102
+AI suggestions saved: INC-000102
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and service state",
+    "Review alarm logs for additional details",
+    "Confirm if simulator is running and configured correctly",
+    "Validate if any external factors could affect the link"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000103
+AI suggestions saved: INC-000103
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch on the tower",
+    "Confirm the status of the power cable connections",
+    "Review the logs from the telecom_simulator for any error messages",
+    "Check the status of the tower's communication interface"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000104
+AI suggestions saved: INC-000104
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and link health",
+    "Review simulator logs for event triggering",
+    "Validate service state and subscriber impact",
+    "Confirm alarm duration and impact data"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000105
+AI suggestions saved: INC-000105
+{
+  "probable_cause": "Power failure in the tower due to electrical fault or external interference",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check for electrical faults in the tower's electrical system",
+    "Inspect the tower for physical damage or debris",
+    "Confirm the status of the power switch and circuit breakers",
+    "Review the tower's maintenance logs for any recent issues"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+No pending AI jobs.
+Analyzing: INC-000106
+AI suggestions saved: INC-000106
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Inspect the power supply and wiring to identify any faults",
+    "Check the status of the tower's main power source",
+    "Verify the integrity of the electrical connections to the tower",
+    "Review the tower's maintenance logs for any recent issues",
+    "Confirm the status of the tower's power management system"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000107
+AI suggestions saved: INC-000107
+{
+  "probable_cause": "Simulated link down due to faulty model or incorrect configuration",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for tower PK-LHR-205",
+    "Check for any anomalies in the simulated network model",
+    "Review logs for any error messages related to tower PK-LHR-205",
+    "Validate the alarm trigger conditions in the simulator",
+    "Confirm if the simulated link down is consistent with expected behavior"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000108
+AI suggestions saved: INC-000108
+{
+  "probable_cause": "Power failure in the telecom simulator caused by a malfunction in the tower's power supply system",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify the power supply status of the tower PK-KHI-301",
+    "Check the power consumption metrics of the tower's electrical system",
+    "Review the simulator logs for any anomalies or errors related to power management",
+    "Confirm the status of the tower's power switch and circuit breaker",
+    "Inspect the physical power connections and wiring for any visible damage or faults"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000109
+AI suggestions saved: INC-000109
+{
+  "probable_cause": "Simulated link down event caused by faulty simulator logic",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator logic for tower PK-RWP-110",
+    "Check for anomalies in simulated network traffic",
+    "Review alarm logs for any unexpected patterns",
+    "Validate simulated link status against actual network conditions",
+    "Confirm if simulator is configured to mimic real network behavior"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000110
+AI suggestions saved: INC-000110
+{
+  "probable_cause": "Power failure in the tower due to faulty wiring or equipment malfunction",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Inspect the power supply and wiring for visible damage or faults",
+    "Verify the status of the power switch and circuit breaker",
+    "Check the status of the tower's main power source",
+    "Review the tower's maintenance logs for any recent issues",
+    "Test the tower's power consumption using a multimeter"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000111
+AI suggestions saved: INC-000111
+{
+  "probable_cause": "Simulator-generated power failure",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for tower PK-ISB-102",
+    "Check power supply status of tower PK-ISB-102",
+    "Review alarm logs for any anomalies or errors",
+    "Confirm if any power-related configurations were modified in the simulator",
+    "Validate the power failure duration and impact on subscribers"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000112
+AI suggestions saved: INC-000112
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and service state",
+    "Review alarm logs for simulator-generated events",
+    "Confirm if any physical link issues are reported",
+    "Validate if any subscriber reports are available"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000113
+AI suggestions saved: INC-000113
+{
+  "probable_cause": "Simulator-generated power failure",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for tower PK-KHI-301",
+    "Check power supply status for tower PK-KHI-301",
+    "Review simulator logs for any anomalies",
+    "Confirm if any power-related configurations were modified",
+    "Validate power distribution network status"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000114
+AI suggestions saved: INC-000114
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and signal quality",
+    "Review alarm logs for any anomalies",
+    "Confirm if simulator is running correctly",
+    "Validate network performance metrics"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000115
+AI analysis failed: HTTP Error 500: Internal Server Error
+Queue status: PENDING
+Analyzing: INC-000115
+AI analysis failed: HTTP Error 500: Internal Server Error
+Queue status: PENDING
+Analyzing: INC-000115
+AI suggestions saved: INC-000115
+{
+  "probable_cause": "Simulator-generated power failure",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for tower PK-FSD-401",
+    "Check power supply status for tower PK-FSD-401",
+    "Review simulator logs for any anomalies",
+    "Confirm if any power-related alerts are present in the system",
+    "Validate if the tower's power status is correctly reflected in the service state"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+AI analysis queue initialized.
+TelecomOps AI Worker started.
+Model: qwen3:1.7b
+Database: D:\Ollama\Projects\TelecomOps-AI-Agent\backups\ai_worker_lab.db
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+Analyzing: INC-000116
+AI suggestions saved: INC-000116
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower",
+    "Check the status of the power switch on the tower",
+    "Confirm if the tower is receiving power from the main grid",
+    "Review the logs from telecom_simulator for any error messages",
+    "Check if the tower's power source is correctly configured"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000117
+AI suggestions saved: INC-000117
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for accurate link down simulation",
+    "Check tower status and health indicators for PK-LHR-205",
+    "Review alarm logs for any anomalies or errors",
+    "Confirm service state transitions for impacted subscribers",
+    "Validate alarm trigger conditions and thresholds"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000118
+AI suggestions saved: INC-000118
+{
+  "probable_cause": "Power failure in the telecom network due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply to the tower PK-KHI-301",
+    "Check the status of the telecom_simulator for any simulated faults",
+    "Review the alarm logs for additional details",
+    "Confirm the power status of the tower's main power source",
+    "Check the network traffic and signal strength at the tower"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000119
+AI suggestions saved: INC-000119
+{
+  "probable_cause": "Simulated link down event caused by telecom simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify simulator configuration for link down events",
+    "Check tower status and link health",
+    "Review simulator logs for event triggering",
+    "Confirm if any simulated faults are being reported",
+    "Validate if any real link issues are present"
+  ],
+  "requires_human_review": true
+}
+Analyzing: INC-000120
+AI suggestions saved: INC-000120
+{
+  "probable_cause": "Power failure in the tower due to simulated fault in telecom_simulator",
+  "confidence": "LOW",
+  "recommended_checks": [
+    "Verify power supply status of tower PK-FSD-401",
+    "Check if telecom_simulator is correctly simulating power failure",
+    "Confirm if tower's power switch is in the OFFLINE state",
+    "Review logs from telecom_simulator for detailed failure information",
+    "Validate if any external power sources are disconnected"
+  ],
+  "requires_human_review": true
+}
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.
+No pending AI jobs.

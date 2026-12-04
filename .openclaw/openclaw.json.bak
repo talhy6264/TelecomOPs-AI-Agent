@@ -1,0 +1,240 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/qwen3:1.7b"
+      },
+      "workspace": "C:\\Users\\support\\.openclaw\\workspace",
+      "models": {
+        "groq/qwen/qwen3.8-27b": {},
+        "groq/qwen/qwen3.6-27b": {},
+        "ollama/qwen2.5:0.5b": {},
+        "ollama/qwen3:1.7b": {}
+      },
+      "sandbox": {
+        "mode": "all",
+        "docker": {
+          "image": "openclaw-sandbox:bookworm-slim"
+        }
+      },
+      "systemAgent": {
+        "agentId": "main"
+      },
+      "heartbeat": {
+        "agentId": "main"
+      }
+    },
+    "ownership": "explicit",
+    "entries": {
+      "main": {
+        "agentDir": "C:\\Users\\support\\.openclaw\\agents\\main\\agent",
+        "identity": {
+          "name": "main"
+        },
+        "name": "main",
+        "workspace": "C:\\Users\\support\\.openclaw\\workspace"
+      },
+      "taskclaw": {
+        "name": "taskclaw",
+        "workspace": "C:\\Users\\support\\.openclaw\\workspace-taskclaw",
+        "agentDir": "C:\\Users\\support\\.openclaw\\agents\\taskclaw\\agent",
+        "identity": {
+          "name": "taskclaw"
+        },
+        "tools": {
+          "allow": [
+            "read"
+          ],
+          "deny": [
+            "exec",
+            "process",
+            "write",
+            "edit",
+            "apply_patch",
+            "browser",
+            "gateway",
+            "message",
+            "cron",
+            "nodes",
+            "sessions_list",
+            "sessions_history",
+            "sessions_send",
+            "sessions_spawn",
+            "web_search",
+            "web_fetch"
+          ]
+        },
+        "sandbox": {
+          "mode": "all",
+          "backend": "docker",
+          "scope": "agent",
+          "workspaceAccess": "none",
+          "docker": {
+            "network": "none",
+            "memory": "384m"
+          }
+        }
+      }
+    }
+  },
+  "channels": {
+    "whatsapp": {
+      "enabled": true,
+      "selfChatMode": true,
+      "dmPolicy": "allowlist",
+      "allowFrom": [
+        "923263368392"
+      ],
+      "groupAllowFrom": [
+        "923263368392"
+      ]
+    }
+  },
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "9b0539eef54721f7ad8c5a43119854f844bcd7a6b3234284"
+    },
+    "bind": "loopback",
+    "mode": "local",
+    "port": 18789,
+    "tailscale": {
+      "mode": "off"
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.11.4",
+    "migrations": {
+      "modelPolicyAllowlist": true,
+      "utilityModelSeparation": true
+    }
+  },
+  "models": {
+    "providers": {
+      "ollama": {
+        "api": "ollama",
+        "apiKey": "ollama-local",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          {
+            "contextWindow": 1048576,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "glm-5.3-flash:cloud",
+            "input": [
+              "text",
+              "image"
+            ],
+            "maxTokens": 1048576,
+            "name": "glm-5.3-flash:cloud",
+            "reasoning": true,
+            "params": {
+              "num_ctx": 1048576
+            }
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "anthropic": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "codex": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "ollama": {
+        "enabled": true
+      },
+      "whatsapp": {
+        "enabled": true
+      },
+      "groq": {
+        "enabled": true
+      }
+    },
+    "allow": [
+      "whatsapp",
+      "ollama",
+      "groq"
+    ]
+  },
+  "tools": {
+    "profile": "minimal",
+    "web": {
+      "search": {
+        "enabled": true,
+        "provider": "ollama"
+      }
+    },
+    "deny": [
+      "group:web",
+      "browser",
+      "exec",
+      "process",
+      "group:fs"
+    ],
+    "byProvider": {
+      "ollama/qwen2.5:0.5b": {
+        "deny": [
+          "group:web",
+          "browser",
+          "exec",
+          "process",
+          "group:fs"
+        ]
+      }
+    }
+  },
+  "wizard": {
+    "accessMode": "full",
+    "lastRunAt": "2026-11-18T07:39:10.329Z",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local",
+    "lastRunVersion": "2026.11.4",
+    "securityAcknowledgedAt": "2026-11-13T06:37:20.717Z"
+  },
+  "auth": {
+    "profiles": {
+      "groq:manual": {
+        "provider": "groq",
+        "mode": "api_key"
+      }
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "main",
+      "match": {
+        "channel": "whatsapp",
+        "accountId": "*"
+      }
+    }
+  ],
+  "talk": {
+    "agentId": "main"
+  },
+  "skills": {
+    "entries": {
+      "openai-whisper-api": {
+        "enabled": false
+      },
+      "sherpa-onnx-tts": {
+        "enabled": false
+      }
+    }
+  }
+}

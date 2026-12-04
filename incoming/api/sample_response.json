@@ -1,0 +1,25 @@
+
+{
+  "alarms": [
+    {
+      "event_id": "LAB-NMS-001",
+      "site_code": "PK-LHR-205",
+      "occurred_at": "2026-12-02T09:30:00+05:00",
+      "fault_code": "POWER_FAILURE",
+      "event_status": "ACTIVE",
+      "network_state": "OFFLINE",
+      "duration_minutes": 15,
+      "affected_users": 2300
+    },
+    {
+      "event_id": "LAB-NMS-002",
+      "site_code": "PK-ISB-102",
+      "occurred_at": "2026-12-02T09:35:00+05:00",
+      "fault_code": "LINK_DOWN",
+      "event_status": "ACTIVE",
+      "network_state": "DEGRADED",
+      "duration_minutes": 8,
+      "affected_users": 300
+    }
+  ]
+}

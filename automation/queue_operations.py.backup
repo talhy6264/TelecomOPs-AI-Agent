@@ -1,0 +1,315 @@
+
+# automation/queue_operations.py
+
+import sqlite3
+import uuid
+
+from contextlib import closing
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_DB = PROJECT_ROOT / "data" / "telecomops.db"
+
+MAX_ATTEMPTS = 3
+
+
+def utc_now():
+    return datetime.now(timezone.utc)
+
+
+def as_text(value):
+    return value.isoformat(timespec="microseconds")
+
+
+class AnalysisQueue:
+
+    def __init__(self, db_path=DEFAULT_DB):
+        self.db_path = Path(db_path)
+
+        if not self.db_path.is_file():
+            raise FileNotFoundError(
+                f"Existing database not found: {self.db_path}"
+            )
+
+    def connect(self):
+        db = sqlite3.connect(self.db_path, timeout=10)
+        db.row_factory = sqlite3.Row
+        return db
+
+    def initialize(self):
+        columns_to_add = {
+            "lease_token": "TEXT",
+            "lease_until": "TEXT",
+            "next_attempt_at": "TEXT",
+            "last_error": "TEXT",
+            "completed_at": "TEXT",
+        }
+
+        with closing(self.connect()) as db:
+            with db:
+                db.execute("BEGIN IMMEDIATE")
+
+                existing = {
+                    row["name"]
+                    for row in db.execute(
+                        "PRAGMA table_info(ai_analysis_queue)"
+                    )
+                }
+
+                required = {
+                    "job_id", "incident_id", "status",
+                    "attempts", "created_at"
+                }
+
+                if not required.issubset(existing):
+                    raise RuntimeError(
+                        "Run Lesson 4.1 queue initialization first."
+                    )
+
+                for name, column_type in columns_to_add.items():
+                    if name not in existing:
+                        db.execute(
+                            f"ALTER TABLE ai_analysis_queue "
+                            f"ADD COLUMN {name} {column_type}"
+                        )
+
+    
+def enqueue(self, incident_id):
+    # Accept incident IDs such as INC-000001.
+    if not isinstance(incident_id, str):
+        raise ValueError("Incident ID must be a string.")
+
+    if not incident_id.startswith("INC-"):
+        raise ValueError("Invalid incident ID format.")
+
+    numeric_part = incident_id[4:]
+
+    if not numeric_part.isascii() or not numeric_part.isdecimal():
+        raise ValueError("Invalid numeric incident ID.")
+
+    numeric_id = int(numeric_part)
+
+    # Use one canonical ID representation.
+    if numeric_id < 1 or incident_id != f"INC-{numeric_id:06d}":
+        raise ValueError("Invalid canonical incident ID.")
+
+    with closing(self.connect()) as db:
+        with db:
+            db.execute("BEGIN IMMEDIATE")
+
+            # incidents.id is INTEGER in our existing database.
+            incident = db.execute(
+                """
+                SELECT id
+                FROM incidents
+                WHERE id = ?
+                """,
+                (numeric_id,)
+            ).fetchone()
+
+            if incident is None:
+                raise ValueError(
+                    f"Incident not found: {incident_id}"
+                )
+
+            cursor = db.execute(
+                """
+                INSERT OR IGNORE INTO ai_analysis_queue
+                    (incident_id, status)
+                VALUES (?, 'PENDING')
+                """,
+                (incident_id,)
+            )
+
+            return cursor.rowcount == 1
+
+
+    def claim_next(self, lease_seconds=600):
+        if lease_seconds <= 0:
+            raise ValueError("Lease must be positive.")
+
+        now = as_text(utc_now())
+        expiry = as_text(
+            utc_now() + timedelta(seconds=lease_seconds)
+        )
+
+        with closing(self.connect()) as db:
+            with db:
+                db.execute("BEGIN IMMEDIATE")
+
+                # Recover expired jobs that still have retries.
+                db.execute(
+                    """
+                    UPDATE ai_analysis_queue
+                    SET status = 'PENDING',
+                        lease_token = NULL,
+                        lease_until = NULL,
+                        next_attempt_at = NULL
+                    WHERE status = 'RUNNING'
+                      AND lease_until <= ?
+                      AND attempts < ?
+                    """,
+                    (now, MAX_ATTEMPTS),
+                )
+
+                # Expired jobs with no retries remaining fail.
+                db.execute(
+                    """
+                    UPDATE ai_analysis_queue
+                    SET status = 'FAILED',
+                        lease_token = NULL,
+                        lease_until = NULL,
+                        last_error = 'Worker lease expired'
+                    WHERE status = 'RUNNING'
+                      AND lease_until <= ?
+                      AND attempts >= ?
+                    """,
+                    (now, MAX_ATTEMPTS),
+                )
+
+                job = db.execute(
+                    """
+                    SELECT job_id, incident_id
+                    FROM ai_analysis_queue
+                    WHERE status = 'PENDING'
+                      AND attempts < ?
+                      AND (
+                          next_attempt_at IS NULL
+                          OR next_attempt_at <= ?
+                      )
+                    ORDER BY job_id
+                    LIMIT 1
+                    """,
+                    (MAX_ATTEMPTS, now),
+                ).fetchone()
+
+                if job is None:
+                    return None
+
+                token = str(uuid.uuid4())
+
+                db.execute(
+                    """
+                    UPDATE ai_analysis_queue
+                    SET status = 'RUNNING',
+                        attempts = attempts + 1,
+                        lease_token = ?,
+                        lease_until = ?,
+                        next_attempt_at = NULL
+                    WHERE job_id = ?
+                      AND status = 'PENDING'
+                    """,
+                    (token, expiry, job["job_id"]),
+                )
+
+                return {
+                    "job_id": job["job_id"],
+                    "incident_id": job["incident_id"],
+                    "lease_token": token,
+                    "lease_until": expiry,
+                }
+
+    def complete(self, job_id, lease_token):
+        now = as_text(utc_now())
+
+        with closing(self.connect()) as db:
+            with db:
+                db.execute("BEGIN IMMEDIATE")
+
+                cursor = db.execute(
+                    """
+                    UPDATE ai_analysis_queue
+                    SET status = 'COMPLETED',
+                        completed_at = ?,
+                        lease_token = NULL,
+                        lease_until = NULL,
+                        last_error = NULL
+                    WHERE job_id = ?
+                      AND lease_token = ?
+                      AND status = 'RUNNING'
+                      AND lease_until > ?
+                    """,
+                    (now, job_id, lease_token, now),
+                )
+
+                if cursor.rowcount != 1:
+                    raise RuntimeError(
+                        "Cannot complete: job ownership expired "
+                        "or token is invalid."
+                    )
+
+    def retry_or_fail(self, job_id, lease_token, error):
+        now = utc_now()
+
+        with closing(self.connect()) as db:
+            with db:
+                db.execute("BEGIN IMMEDIATE")
+
+                job = db.execute(
+                    """
+                    SELECT attempts, lease_until
+                    FROM ai_analysis_queue
+                    WHERE job_id = ?
+                      AND lease_token = ?
+                      AND status = 'RUNNING'
+                    """,
+                    (job_id, lease_token),
+                ).fetchone()
+
+                if (
+                    job is None
+                    or job["lease_until"] <= as_text(now)
+                ):
+                    raise RuntimeError(
+                        "Worker no longer owns this job."
+                    )
+
+                exhausted = job["attempts"] >= MAX_ATTEMPTS
+
+                if exhausted:
+                    status = "FAILED"
+                    retry_time = None
+                else:
+                    status = "PENDING"
+                    delay = 2 ** job["attempts"]
+                    retry_time = as_text(
+                        now + timedelta(seconds=delay)
+                    )
+
+                db.execute(
+                    """
+                    UPDATE ai_analysis_queue
+                    SET status = ?,
+                        next_attempt_at = ?,
+                        last_error = ?,
+                        lease_token = NULL,
+                        lease_until = NULL
+                    WHERE job_id = ?
+                      AND lease_token = ?
+                    """,
+                    (
+                        status,
+                        retry_time,
+                        str(error)[:500],
+                        job_id,
+                        lease_token,
+                    ),
+                )
+
+                return status
+
+    def list_jobs(self):
+        with closing(self.connect()) as db:
+            rows = db.execute(
+                """
+                SELECT job_id, incident_id, status,
+                       attempts, lease_until,
+                       next_attempt_at, last_error
+                FROM ai_analysis_queue
+                ORDER BY job_id
+                """
+            ).fetchall()
+
+            return [dict(row) for row in rows]

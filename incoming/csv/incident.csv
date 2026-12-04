@@ -1,0 +1,3 @@
+schema_version,alarm_id,source,tower_id,timestamp,alarm_type,alarm_status,service_state,duration_minutes,impacted_subscribers
+1.0,LAB-CSV-001,telecom_simulator,PK-ISB-102,2026-12-02T10:40:00+05:00,POWER_FAILURE,RAISED,OFFLINE,15,1700
+1.0,LAB-CSV-002,telecom_simulator,PK-LHR-205,2026-12-02T10:45:00+05:00,LINK_DOWN,RAISED,DEGRADED,7,450

@@ -1,0 +1,316 @@
+
+# dashboard/server.py
+
+import argparse
+import html
+import json
+import sqlite3
+
+from contextlib import closing
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+
+def read_dashboard(db_path):
+    """Load incident and AI data without modifying SQLite."""
+
+    path = Path(db_path).resolve()
+
+    if not path.is_file():
+        raise FileNotFoundError(f"Database not found: {path}")
+
+    # SQLite URI: open an existing database in read-only mode.
+    uri = path.as_uri() + "?mode=ro"
+
+    with closing(sqlite3.connect(uri, uri=True)) as db:
+        db.row_factory = sqlite3.Row
+
+        tables = {
+            row["name"]
+            for row in db.execute(
+                "SELECT name FROM sqlite_master WHERE type='table'"
+            )
+        }
+
+        if not {"incidents", "alarms"}.issubset(tables):
+            raise RuntimeError("Required incident tables are missing.")
+
+        has_queue = "ai_analysis_queue" in tables
+        has_results = "ai_analysis_results" in tables
+
+        queue_join = (
+            "LEFT JOIN ai_analysis_queue q "
+            "ON q.incident_id = printf('INC-%06d', i.id)"
+            if has_queue else ""
+        )
+
+        results_join = (
+            "LEFT JOIN ai_analysis_results r "
+            "ON r.incident_id = printf('INC-%06d', i.id)"
+            if has_results else ""
+        )
+
+        queue_status = (
+            "q.status AS queue_status"
+            if has_queue else "NULL AS queue_status"
+        )
+
+        suggestions = (
+            "r.suggestion_json AS suggestion_json"
+            if has_results else "NULL AS suggestion_json"
+        )
+
+        query = f"""
+            SELECT
+                i.id, i.tower_id, i.priority, i.status,
+                i.created_at, a.alarm_type,
+                {queue_status},
+                {suggestions}
+            FROM incidents i
+            LEFT JOIN alarms a ON i.alarm_row_id = a.id
+            {queue_join}
+            {results_join}
+            ORDER BY i.id DESC
+            LIMIT 50
+        """
+
+        records = [dict(row) for row in db.execute(query)]
+
+    return records
+
+
+def escape(value):
+    """Turn any value into safe text for HTML."""
+
+    return html.escape(
+        "" if value is None else str(value),
+        quote=True
+    )
+
+
+def render_analysis(raw_json):
+    """Format saved model recommendations for display."""
+
+    if not raw_json:
+        return "<p>No saved AI suggestions.</p>"
+
+    try:
+        analysis = json.loads(raw_json)
+
+        if not isinstance(analysis, dict):
+            raise ValueError("Invalid analysis")
+
+        cause = escape(analysis.get("probable_cause", "Unknown"))
+        confidence = escape(analysis.get("confidence", "UNKNOWN"))
+        review = analysis.get("requires_human_review") is True
+
+        checks = analysis.get("recommended_checks", [])
+
+        if not isinstance(checks, list):
+            checks = []
+
+        items = "".join(
+            f"<li>{escape(check)}</li>"
+            for check in checks[:5]
+        )
+
+        return (
+            f"<p><b>Possible cause:</b> {cause}</p>"
+            f"<p><b>Confidence:</b> {confidence}</p>"
+            f"<p><b>Human review required:</b> "
+            f"{'Yes' if review else 'Not confirmed'}</p>"
+            f"<ol>{items}</ol>"
+        )
+
+    except (ValueError, TypeError):
+        return "<p>Stored AI result could not be displayed.</p>"
+
+
+def render_page(records):
+    """Build a simple local NOC dashboard."""
+
+    total = len(records)
+    critical = sum(
+        row["priority"] == "CRITICAL"
+        for row in records
+    )
+    completed = sum(
+        row["queue_status"] == "COMPLETED"
+        for row in records
+    )
+
+    cards = []
+
+    for row in records:
+        incident_id = f"INC-{row['id']:06d}"
+
+        cards.append(f"""
+        <section class="incident">
+            <h3>{escape(incident_id)}</h3>
+
+            <p><b>Tower:</b> {escape(row['tower_id'])}</p>
+            <p><b>Alarm:</b> {escape(row['alarm_type'])}</p>
+            <p><b>Priority:</b> {escape(row['priority'])}</p>
+            <p><b>Incident status:</b> {escape(row['status'])}</p>
+            <p><b>AI queue:</b>
+                {escape(row['queue_status'] or 'NOT QUEUED')}
+            </p>
+
+            <details>
+                <summary>View AI suggestions</summary>
+                {render_analysis(row['suggestion_json'])}
+            </details>
+        </section>
+        """)
+
+    content = "\n".join(cards) or "<p>No incidents found.</p>"
+
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="15">
+<title>TelecomOps NOC</title>
+<style>
+  body {{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f3f6fa;
+    color: #182638;
+  }}
+  header {{
+    background: #132b46;
+    color: white;
+    padding: 22px;
+  }}
+  main {{
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 16px;
+  }}
+  .stats {{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+  }}
+  .stat, .incident {{
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #dce3ec;
+  }}
+  .stat {{
+    flex: 1;
+    min-width: 130px;
+  }}
+  .number {{
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 8px;
+  }}
+  .incident {{
+    margin-bottom: 14px;
+  }}
+  .incident h3 {{
+    margin-top: 0;
+  }}
+  details {{
+    border-top: 1px solid #ddd;
+    padding-top: 12px;
+    margin-top: 12px;
+  }}
+  summary {{
+    cursor: pointer;
+    font-weight: bold;
+  }}
+  li {{
+    margin-bottom: 8px;
+  }}
+</style>
+</head>
+<body>
+<header>
+  <h1>TelecomOps NOC Dashboard</h1>
+  <p>Local read-only incident monitoring — refreshes every 15 seconds</p>
+</header>
+<main>
+  <div class="stats">
+    <div class="stat">Incidents shown
+      <div class="number">{total}</div>
+    </div>
+    <div class="stat">Critical shown
+      <div class="number">{critical}</div>
+    </div>
+    <div class="stat">AI completed shown
+      <div class="number">{completed}</div>
+    </div>
+  </div>
+  {content}
+</main>
+</body>
+</html>"""
+
+
+class DashboardHandler(BaseHTTPRequestHandler):
+    database_path = None
+
+    def do_GET(self):
+        if self.path != "/":
+            self.send_error(404)
+            return
+
+        try:
+            records = read_dashboard(self.database_path)
+            page = render_page(records)
+            data = page.encode("utf-8")
+
+        except (sqlite3.Error, OSError, RuntimeError) as error:
+            print("Dashboard read error:", error)
+            self.send_error(500, "Unable to read dashboard data")
+            return
+
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(data)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Security-Policy",
+                         "default-src 'none'; style-src 'unsafe-inline'")
+        self.end_headers()
+        self.wfile.write(data)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--db", required=True)
+    parser.add_argument("--port", type=int, default=8088)
+    args = parser.parse_args()
+
+    db_path = Path(args.db).resolve()
+
+    # Check the database before starting the web server.
+    read_dashboard(db_path)
+
+    DashboardHandler.database_path = db_path
+
+    # Bind only to local loopback, not the whole network.
+    server = ThreadingHTTPServer(
+        ("127.0.0.1", args.port),
+        DashboardHandler
+    )
+
+    print("Dashboard: http://127.0.0.1:" + str(args.port))
+    print("Database:", db_path)
+    print("Press Ctrl+C to stop.")
+
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nDashboard stopped.")
+    finally:
+        server.server_close()
+
+
+if __name__ == "__main__":
+    main()

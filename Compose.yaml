@@ -1,0 +1,28 @@
+
+services:
+  telecom-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: telecomops-worker:dev
+
+    command:
+      - python
+      - -m
+      - monitoring.worker
+      - --cycles
+      - "5"
+      - --interval
+      - "2"
+
+    restart: "no"
+
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+
+    volumes:
+      - telecomops_data:/app/data
+
+volumes:
+  telecomops_data:

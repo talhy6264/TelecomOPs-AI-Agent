@@ -1,0 +1,141 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/qwen2.5:0.5b"
+      },
+      "workspace": "C:\\Users\\support\\.openclaw\\workspace",
+      "models": {
+        "groq/qwen/qwen3.8-27b": {},
+        "groq/qwen/qwen3.6-27b": {},
+        "ollama/qwen2.5:0.5b": {}
+      }
+    },
+    "entries": {
+      "main": {
+        "agentDir": "C:\\Users\\support\\.openclaw\\agents\\main\\agent",
+        "identity": {
+          "name": "main"
+        },
+        "name": "main",
+        "workspace": "C:\\Users\\support\\.openclaw\\workspace"
+      }
+    }
+  },
+  "channels": {
+    "whatsapp": {
+      "enabled": true,
+      "selfChatMode": true,
+      "dmPolicy": "allowlist",
+      "allowFrom": [
+        "923263368392"
+      ]
+    }
+  },
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "9b0539eef54721f7ad8c5a43119854f844bcd7a6b3234284"
+    },
+    "bind": "loopback",
+    "mode": "local",
+    "port": 18789,
+    "tailscale": {
+      "mode": "off"
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.11.3",
+    "migrations": {
+      "modelPolicyAllowlist": true,
+      "utilityModelSeparation": true
+    }
+  },
+  "models": {
+    "providers": {
+      "ollama": {
+        "api": "ollama",
+        "apiKey": "ollama-local",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          {
+            "contextWindow": 1048576,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "glm-5.3-flash:cloud",
+            "input": [
+              "text",
+              "image"
+            ],
+            "maxTokens": 1048576,
+            "name": "glm-5.3-flash:cloud",
+            "reasoning": true
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "anthropic": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "codex": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "ollama": {
+        "enabled": true
+      },
+      "whatsapp": {
+        "enabled": true
+      },
+      "groq": {
+        "enabled": true
+      }
+    }
+  },
+  "tools": {
+    "profile": "minimal",
+    "web": {
+      "search": {
+        "enabled": true,
+        "provider": "ollama"
+      }
+    },
+    "deny": [
+      "group:web",
+      "browser",
+      "exec",
+      "process",
+      "group:fs"
+    ]
+  },
+  "wizard": {
+    "accessMode": "full",
+    "lastRunAt": "2026-11-13T06:39:02.452Z",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local",
+    "lastRunVersion": "2026.11.3",
+    "securityAcknowledgedAt": "2026-11-13T06:37:20.717Z"
+  },
+  "auth": {
+    "profiles": {
+      "groq:manual": {
+        "provider": "groq",
+        "mode": "api_key"
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TelecomOps AI | Project Overview</title>
+  <link rel="stylesheet" href="/home.css">
+  <script>
+  try {
+    const theme = localStorage.getItem("telecomops.theme");
+    document.documentElement.dataset.theme =
+      theme === "dark" ? "dark" : "light";
+  } catch {
+    document.documentElement.dataset.theme = "light";
+  }
+</script>
+</head>
+<body>
+  <header class="site-header">
+    
+<a class="logo" href="/">
+  <img
+    src="/telecomops-logo.webp"
+    alt="TelecomOps AI Agent"
+    class="official-home-logo"
+  >
+</a>
+
+      <span class="logo-mark">T</span>
+      <span>TELECOMOPS <small>AI NETWORK OPERATIONS</small></span>
+    </a>
+
+    <nav class="navigation">
+      <a href="#overview">Overview</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#developer">Developer</a>
+      {% if signed_in %}
+        <a class="nav-button" href="/operations">Open NOC</a>
+      {% else %}
+        <a href="/signup">Sign Up</a>
+        <a class="nav-button" href="/login">Login</a>
+      {% endif %}
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <p class="eyebrow">INTELLIGENT NETWORK OPERATIONS</p>
+        <h1>Engineering Smarter Telecom Incident Response.</h1>
+
+        <p class="lead">
+          TelecomOps AI Agent is a local AI-assisted Network
+          Operations Center project built using Python, SQLite,
+          Docker, and Ollama.
+        </p>
+
+        <p class="lead">
+          The system is designed to detect telecom incidents,
+          organize tickets, prioritize alarms, and provide
+          human-reviewed diagnostic suggestions.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-button" href="/operations">
+            Launch NOC Workspace
+          </a>
+          <a class="secondary-button" href="#architecture">
+            Explore Architecture
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-panel">
+        <div class="panel-heading">
+          <span class="live-indicator"></span>
+          TELECOMOPS SYSTEM WORKFLOW
+        </div>
+
+        <div class="flow-step">01 · Alarm Simulation / Monitoring API</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step">02 · Python Validation & Severity</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step">03 · SQLite Incident & Queue</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step">04 · Ollama AI Analysis</div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-step final-step">
+          05 · NOC Dashboard & Human Review
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="architecture">
+      <div class="section-heading">
+        <p class="eyebrow">PROJECT CAPABILITIES</p>
+        <h2>Built for Network Operations Learning</h2>
+        <p>
+          A modular system connecting telecom monitoring
+          concepts with practical DevOps and AI engineering.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3>Incident Management</h3>
+          <p>Record tower alarms, classify severity, and track incident tickets.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3>AI Diagnostics</h3>
+          <p>Use local Ollama inference to recommend checks for network incidents.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3>Durable Processing</h3>
+          <p>Persist alarm records and use SQLite queues for reliable analysis.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-number">04</span>
+          <h3>Monitoring Dashboard</h3>
+          <p>Search incidents, filter severity, and inspect AI suggestions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="developer-section section" id="developer">
+      <div>
+        <p class="eyebrow">PROJECT DEVELOPER</p>
+        <h2>{{ owner_name }}</h2>
+        <p class="developer-role">
+          AI Engineering · Python · DevOps · Telecom Monitoring
+        </p>
+      </div>
+
+      <div class="contribution-panel">
+        <h3>My Contribution</h3>
+        <p>
+          Designed and developed the TelecomOps AI Agent as
+          a practical learning project focused on telecom
+          incident management and AI-assisted operations.
+        </p>
+        <ul>
+          <li>Developed Python-based telecom alarm simulations.</li>
+          <li>Implemented severity classification and SQLite persistence.</li>
+          <li>Built durable AI analysis queue functionality.</li>
+          <li>Integrated Ollama for incident diagnostic recommendations.</li>
+          <li>Developed a searchable local NOC monitoring dashboard.</li>
+          <li>Worked on Docker, automation, and system reliability.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>TelecomOps AI Agent · Engineering Project</span>
+    <span>Simulated operations · Human-reviewed AI</span>
+  </footer>
+</body>
+</html>

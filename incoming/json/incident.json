@@ -1,0 +1,27 @@
+
+[
+  {
+    "schema_version": "1.0",
+    "alarm_id": "LAB-JSON-001",
+    "source": "telecom_simulator",
+    "tower_id": "PK-ISB-102",
+    "timestamp": "2026-12-02T10:30:00+05:00",
+    "alarm_type": "POWER_FAILURE",
+    "alarm_status": "RAISED",
+    "service_state": "OFFLINE",
+    "duration_minutes": 12,
+    "impacted_subscribers": 1500
+  },
+  {
+    "schema_version": "1.0",
+    "alarm_id": "LAB-JSON-002",
+    "source": "telecom_simulator",
+    "tower_id": "PK-LHR-205",
+    "timestamp": "2026-12-02T10:35:00+05:00",
+    "alarm_type": "LINK_DOWN",
+    "alarm_status": "RAISED",
+    "service_state": "DEGRADED",
+    "duration_minutes": 5,
+    "impacted_subscribers": 350
+  }
+]

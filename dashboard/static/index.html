@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="__CSRF_TOKEN__">
+  <title>TelecomOps | Network Operations Center</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+
+    <aside class="sidebar">
+
+      <div class="nav-label">WORKSPACE</div>
+
+      <nav>
+        <a class="nav-item active" href="#overview">◈ Overview</a>
+        <a class="nav-item" href="#registry">▤ Incidents</a>
+        <a class="nav-item" href="#registry">◇ AI Analysis</a>
+        <a class="nav-item" href="/">⌂ Project Home</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <span class="indicator"></span>
+        <div>
+          <strong>Local Environment</strong>
+          <small>Simulated telecom monitoring</small>
+        </div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      
+<header class="topbar">
+
+  <!-- LEFT: Official project branding -->
+  <a href="/" class="topbar-brand">
+    <img
+      src="/telecomops-mark.webp"
+      alt="TelecomOps AI Agent logo"
+      class="topbar-logo"
+    >
+
+    <span class="topbar-brand-text">
+      <strong>TelecomOps</strong>
+      <small>AI AGENT · NOC COMMAND CENTER</small>
+    </span>
+  </a>
+
+  <!-- CENTER: Live operational status -->
+  <div class="topbar-status">
+
+    <span class="service-status database-status">
+      <span class="status-dot"></span>
+      <span id="connectionStatus">Connecting...</span>
+    </span>
+
+    <span
+      id="aiWorkerStatus"
+      class="service-status worker-status"
+    >
+      AI Worker: Checking...
+    </span>
+
+  </div>
+
+  <!-- RIGHT: Account and Settings -->
+  <div class="topbar-actions">
+
+    <div class="settings-wrapper">
+
+      <button
+        type="button"
+        id="settingsToggle"
+        class="top-settings-button"
+        aria-expanded="false"
+        aria-controls="settingsMenu"
+        aria-label="Open account settings"
+      >
+        <span class="settings-gear">⚙</span>
+        <span>Settings</span>
+        <span class="settings-chevron">⌄</span>
+      </button>
+
+      <div
+        id="settingsMenu"
+        class="top-settings-menu"
+        hidden
+      >
+
+        <div class="settings-menu-heading">
+          <strong>Account & Preferences</strong>
+          <small>TelecomOps workspace settings</small>
+        </div>
+
+        <div class="settings-menu-section">
+          <span class="settings-menu-label">
+            APPEARANCE
+          </span>
+
+          <button
+            id="themeToggle"
+            class="settings-menu-item"
+            type="button"
+          >
+            <span id="themeIcon">☾</span>
+            <span id="themeText">Switch to Dark Mode</span>
+          </button>
+        </div>
+
+        <div class="settings-menu-section">
+          <span class="settings-menu-label">
+            NAVIGATION
+          </span>
+
+          <a href="/" class="settings-menu-item">
+            <span>⌂</span>
+            Project Home
+          </a>
+
+          <a href="/operations" class="settings-menu-item">
+            <span>▦</span>
+            NOC Workspace
+          </a>
+        </div>
+
+        <div class="settings-menu-section">
+          <form action="/logout" method="POST">
+            <input
+              type="hidden"
+              name="csrf"
+              value="__CSRF_TOKEN__"
+            >
+
+            <button
+              class="settings-menu-item signout-item"
+              type="submit"
+            >
+              <span>⇥</span>
+              Sign Out
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="topbar-avatar" title="NOC Account">
+      NOC
+    </div>
+
+  </div>
+
+</header>
+
+
+      <main>
+        <section class="page-heading" id="overview">
+          <div>
+            <p class="eyebrow">OPERATIONS OVERVIEW</p>
+            <h1>Network Incident Management</h1>
+            <p class="subtitle">
+              Monitor simulated incidents, triage severity,
+              and review AI-assisted diagnostics.
+            </p>
+          </div>
+
+          <button id="generateBtn" class="primary-button">
+            <span>＋</span>
+            Generate 5 Incidents
+          </button>
+        </section>
+
+        <div id="notice" class="notice" role="status"></div>
+
+        <section class="metrics">
+          <article class="metric-card">
+            <div class="metric-top">
+              <span>Total Incidents</span>
+              <span class="metric-icon">▤</span>
+            </div>
+            <strong id="totalCount">—</strong>
+            <small>Saved incident tickets</small>
+          </article>
+
+          <article class="metric-card critical-card">
+            <div class="metric-top">
+              <span>Critical Alerts</span>
+              <span class="metric-icon">!</span>
+            </div>
+            <strong id="criticalCount">—</strong>
+            <small>Require operational attention</small>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-top">
+              <span>AI Processing</span>
+              <span class="metric-icon">◷</span>
+            </div>
+            <strong id="pendingCount">—</strong>
+            <small>Pending and running jobs</small>
+          </article>
+
+          <article class="metric-card completed-card">
+            <div class="metric-top">
+              <span>AI Completed</span>
+              <span class="metric-icon">✓</span>
+            </div>
+            <strong id="completedCount">—</strong>
+            <small>Saved Ollama analyses</small>
+          </article>
+        </section>
+
+        <section class="panel" id="registry">
+          <div class="panel-heading">
+            <div>
+              <h2>Incident Registry</h2>
+              <p>Search, filter, and inspect incident evidence.</p>
+            </div>
+            <button
+              id="analyzePendingBtn"
+              class="analysis-action"
+              type="button"
+            >
+              ◈ Analyze Pending
+            </button>
+            <span class="refresh-label">
+              Auto-refresh · 5s
+            </span>
+          </div>
+
+          <div class="toolbar">
+            <label class="search-box">
+              <span>⌕</span>
+              <input id="searchInput" type="search"
+                placeholder="Search incident ID, tower, alarm..."
+                aria-label="Search incidents">
+            </label>
+
+            <select id="priorityFilter" aria-label="Filter priority">
+                <button id="searchBtn" class="outline-button" type="button">
+  Search
+</button>
+              <option value="ALL">All priorities</option>
+              <option value="CRITICAL">Critical</option>
+              <option value="MAJOR">Major</option>
+              <option value="MINOR">Minor</option>
+              <option value="WARNING">Warning</option>
+            </select>
+
+            <select id="aiFilter" aria-label="Filter AI status">
+              <option value="ALL">All AI statuses</option>
+              <option value="PENDING">Pending</option>
+              <option value="RUNNING">Running</option>
+              <option value="COMPLETED">Completed</option>
+              <option value="FAILED">Failed</option>
+              <option value="NOT QUEUED">Not queued</option>
+            </select>
+
+            <button id="clearFilters" class="outline-button">
+              Clear
+            </button>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Incident ID</th>
+                  <th>Site / Tower</th>
+                  <th>Alarm</th>
+                  <th>Severity</th>
+                  <th>AI Status</th>
+                  <th>Created</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="incidentRows">
+                <tr>
+                  <td colspan="7" class="empty">
+                    Loading incident records...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <footer class="panel-footer">
+            <span id="resultCount">0 incidents shown</span>
+            <span>Displaying up to 300 recent incidents</span>
+          </footer>
+        </section>
+
+        <section class="panel detail-panel" id="details">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">INCIDENT INVESTIGATION</p>
+              <h2 id="detailTitle">Select an incident</h2>
+            </div>
+            <span id="detailSeverity" class="pill neutral">
+              Not selected
+            </span>
+          </div>
+
+          <div id="incidentDetail" class="detail-content">
+            Select View Details in the incident registry.
+          </div>
+        </section>
+
+        <footer class="page-footer">
+          TelecomOps AI Agent · Local training environment
+          · Recommendations require human verification.
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,181 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>
+    {{ "Create Account" if mode == "signup" else "Login" }}
+    | TelecomOps
+  </title>
+
+  <link rel="stylesheet" href="/home.css">
+  <script>
+  try {
+    const theme = localStorage.getItem("telecomops.theme");
+    document.documentElement.dataset.theme =
+      theme === "dark" ? "dark" : "light";
+  } catch {
+    document.documentElement.dataset.theme = "light";
+  }
+</script>
+</head>
+
+<body class="auth-body">
+
+  <header class="site-header">
+    <a href="/" class="logo">
+      <span class="logo-mark">T</span>
+      <span>
+        TELECOMOPS
+        <small>AI NETWORK OPERATIONS</small>
+      </span>
+    </a>
+
+    <nav class="navigation">
+      <a href="/">← Back to Home</a>
+    </nav>
+  </header>
+
+  <main class="auth-layout">
+
+    <section class="auth-card">
+
+      <div class="auth-heading">
+        <p class="eyebrow">TELECOMOPS SECURE ACCESS</p>
+
+        {% if mode == "signup" %}
+          <h1>Create Your Account</h1>
+          <p>
+            Join the TelecomOps platform and access
+            the AI-powered NOC workspace.
+          </p>
+        {% else %}
+          <h1>Welcome Back</h1>
+          <p>
+            Sign in to manage incidents and review
+            AI diagnostic recommendations.
+          </p>
+        {% endif %}
+      </div>
+
+      {% if error %}
+        <div class="auth-error" role="alert">
+          {{ error }}
+        </div>
+      {% endif %}
+
+      <form
+        method="POST"
+        action="{{ '/signup' if mode == 'signup' else '/login' }}"
+        class="auth-form"
+      >
+
+        <input
+          type="hidden"
+          name="csrf"
+          value="{{ csrf }}"
+        >
+
+        {% if mode == "signup" %}
+          <div class="form-group">
+            <label for="full_name">Full Name</label>
+            <input
+              id="full_name"
+              type="text"
+              name="full_name"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              minlength="2"
+              maxlength="100"
+              required
+            >
+          </div>
+        {% endif %}
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            id="email"
+            type="email"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            maxlength="254"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            name="password"
+            placeholder="Enter your password"
+            autocomplete="{{ 'new-password' if mode == 'signup' else 'current-password' }}"
+            minlength="{{ 12 if mode == 'signup' else 1 }}"
+            required
+          >
+          {% if mode == "login" %}
+  <div class="forgot-password-row">
+    <a href="/forgot-password" class="forgot-password-link">
+      Forgot Password?
+    </a>
+  </div>
+{% endif %}
+        </div>
+
+        {% if mode == "signup" %}
+          <div class="form-group">
+            <label for="confirm_password">Confirm Password</label>
+            <input
+              id="confirm_password"
+              type="password"
+              name="confirm_password"
+              placeholder="Confirm your password"
+              autocomplete="new-password"
+              minlength="12"
+              required
+            >
+          </div>
+
+          <p class="password-hint">
+            Use at least 12 characters. A long,
+            unique passphrase is recommended.
+          </p>
+        {% endif %}
+
+        <button class="auth-submit" type="submit">
+          {% if mode == "signup" %}
+            Create Account
+          {% else %}
+            Sign In
+          {% endif %}
+        </button>
+
+      </form>
+
+      <div class="auth-switch">
+        {% if mode == "signup" %}
+          Already have an account?
+          <a href="/login">Sign In</a>
+        {% else %}
+          New to TelecomOps?
+          <a href="/signup">Create Account</a>
+        {% endif %}
+      </div>
+
+      <div class="auth-security">
+        <span>◇</span>
+        Local account authentication · Passwords stored as hashes
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
