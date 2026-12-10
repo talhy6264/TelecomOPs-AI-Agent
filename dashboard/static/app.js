@@ -483,3 +483,110 @@ async function analyzePendingIncidents() {
 
 document.getElementById("analyzePendingBtn")
   .addEventListener("click", analyzePendingIncidents);
+
+async function initializeRolePreview() {
+  const section = document.getElementById(
+    "rolePreviewSection"
+  );
+
+  if (!section) return;
+
+  try {
+    const response = await fetch("/api/role-preview");
+
+    // Operators and Viewers cannot access role switching.
+    if (!response.ok) return;
+
+    const data = await response.json();
+
+    section.hidden = false;
+
+    const activeRole = data.preview_active
+      ? data.effective_role
+      : "";
+
+    const buttons = section.querySelectorAll(
+      "[data-preview-role]"
+    );
+
+    buttons.forEach(button => {
+      const selected =
+        button.dataset.previewRole === activeRole;
+
+      button.classList.toggle("active", selected);
+
+      button.setAttribute(
+        "aria-pressed",
+        String(selected)
+      );
+    });
+
+    if (data.preview_active) {
+      const banner = document.createElement("div");
+
+      banner.className = "role-preview-banner";
+
+      banner.textContent =
+        `PREVIEW MODE: ${data.effective_role} — ` +
+        `Your actual account remains ${data.actual_role}.`;
+
+      const main = document.querySelector("main");
+
+      if (main) {
+        main.prepend(banner);
+      }
+    }
+
+  } catch (error) {
+    console.error("Role preview unavailable", error);
+  }
+}
+
+
+async function switchPreviewRole(role) {
+  const buttons = document.querySelectorAll(
+    "[data-preview-role]"
+  );
+
+  buttons.forEach(button => button.disabled = true);
+
+  try {
+    const response = await fetch("/api/role-preview", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-CSRF-Token": csrfToken
+      },
+      body: JSON.stringify({
+        role: role
+      })
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(
+        result.error || "Unable to switch role"
+      );
+    }
+
+    // Reload the NOC with the selected permissions.
+    window.location.assign("/operations");
+
+  } catch (error) {
+    alert(error.message);
+    buttons.forEach(button => button.disabled = false);
+  }
+}
+
+
+document.querySelectorAll(
+  "[data-preview-role]"
+).forEach(button => {
+  button.addEventListener("click", () => {
+    switchPreviewRole(button.dataset.previewRole);
+  });
+});
+
+
+initializeRolePreview();

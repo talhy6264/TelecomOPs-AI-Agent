@@ -24,18 +24,12 @@ from dashboard.acess_control import (
     current_account,
     get_account,
     permission_allowed,
+    effective_role,
 )
 
 from dashboard.n8n_events import notify_n8n_async
 
 from automation.incident_scheduler import make_batch
-
-from flask import render_template, request, redirect, url_for
-from dashboard.acess_control import (
-    list_accounts,
-    update_account,
-    current_account,
-)
 
 import os
 import re
@@ -126,8 +120,22 @@ def enforce_noc_permissions():
         permission = "generate"
     elif path == "/api/analysis/process-pending":
         permission = "analyze"
-    elif path == "/admin" or path.startswith("/admin/"):
-        permission = "manage_users"
+    elif path == "/api/me":
+        permission = "view_noc"
+    elif path == "/api/role-preview":
+        user = current_account()
+
+        if user is None:
+            return jsonify({
+                "error": "Authentication required"
+            }), 401
+
+        if user["role"] not in ("OWNER", "ADMIN"):
+            return jsonify({
+                "error": "Permission denied"
+            }), 403
+
+        return None
     elif path.startswith("/api/"):
         return jsonify({
             "error": "API route not authorized"
@@ -432,15 +440,17 @@ def signup_page():
                             INSERT INTO local_users (
                                 full_name,
                                 email,
-                                password_hash
+                                password_hash,
+                                role,
+                                is_approved
                             )
-                            VALUES (?, ?, ?)
+                            VALUES (?, ?, ?, 'VIEWER', 1)
                             """,
                             (name, email, password_hash)
                         )
 
                 return redirect(
-                    url_for("login_page", registered="pending")
+                    url_for("login_page", registered="active")
                 )
 
             except sqlite3.IntegrityError:
@@ -754,52 +764,74 @@ def logout():
     return redirect(url_for("homepage"))
 
 
-@app.get("/admin")
+@app.get("/api/me")
 @login_required
-def admin_dashboard():
-    actor = current_account()
+def my_account_api():
+    user = current_account()
 
-    # The before_request guard also checks access.
-    if not actor or actor["role"] not in ("OWNER", "ADMIN"):
-        return "Access denied.", 403
+    if user is None:
+        return jsonify({
+            "error": "Authentication required"
+        }), 401
 
-    return render_template(
-        "admin.html",
-        users=list_accounts(),
-        actor=actor,
-        csrf=csrf_token(),
-    )
+    return jsonify({
+        "actual_role": user["role"],
+        "role": effective_role(user),
+        "approved": bool(user["is_approved"]),
+        "can_generate": (
+            effective_role(user) in ("OWNER", "ADMIN", "OPERATOR")
+        ),
+        "can_analyze": (
+            effective_role(user) in ("OWNER", "ADMIN", "OPERATOR")
+        ),
+    })
 
 
-@app.post("/admin/users/<int:user_id>")
+@app.route(
+    "/api/role-preview",
+    methods=["GET", "POST"]
+)
 @login_required
-def admin_update_user(user_id):
-    # Keep the application's existing CSRF validation.
-    check_csrf()
+def role_preview_api():
 
-    actor = current_account()
+    user = current_account()
 
-    if not actor or actor["role"] not in ("OWNER", "ADMIN"):
-        return "Access denied.", 403
+    if user is None:
+        return jsonify({
+            "error": "Authentication required"
+        }), 401
 
-    role = request.form.get("role", "VIEWER")
-    approved = request.form.get("approved") == "1"
+    # Only real Owner/Admin accounts may switch preview roles.
+    if user["role"] not in ("OWNER", "ADMIN"):
+        return jsonify({
+            "error": "Permission denied"
+        }), 403
 
-    try:
-        update_account(
-            actor=actor,
-            target_id=user_id,
-            role=role,
-            approved=approved,
-        )
+    if request.method == "POST":
+        check_csrf()
 
-    except PermissionError:
-        return "You cannot modify this account.", 403
+        data = request.get_json(silent=True) or {}
+        selected = data.get("role")
 
-    except ValueError:
-        return "Invalid account update.", 400
+        # Empty value restores original permissions.
+        if selected in (None, ""):
+            session.pop("role_preview", None)
 
-    return redirect(url_for("admin_dashboard"))
+        elif selected in ("OPERATOR", "VIEWER"):
+            session["role_preview"] = selected
+
+        else:
+            return jsonify({
+                "error": "Invalid preview role"
+            }), 400
+
+    return jsonify({
+        "actual_role": user["role"],
+        "effective_role": effective_role(user),
+        "preview_active": (
+            effective_role(user) != user["role"]
+        ),
+    })
 
 # ---------------- START APPLICATION ----------------
 

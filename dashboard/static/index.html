@@ -81,8 +81,6 @@
         aria-label="Open account settings"
       >
         <span class="settings-gear">⚙</span>
-        <span>Settings</span>
-        <span class="settings-chevron">⌄</span>
       </button>
 
       <div
@@ -94,6 +92,50 @@
         <div class="settings-menu-heading">
           <strong>Account & Preferences</strong>
           <small>TelecomOps workspace settings</small>
+        </div>
+
+        <!-- ROLE PREVIEW SWITCHER -->
+        <div
+          id="rolePreviewSection"
+          class="settings-menu-section"
+          hidden
+        >
+          <span class="settings-menu-label">
+            TEST WEBSITE AS
+          </span>
+
+          <div class="role-preview-controls">
+            <button
+              type="button"
+              class="role-preview-option"
+              data-preview-role=""
+            >
+              <span>🛡️</span>
+              <span>Owner / Admin</span>
+            </button>
+
+            <button
+              type="button"
+              class="role-preview-option"
+              data-preview-role="OPERATOR"
+            >
+              <span>⚙️</span>
+              <span>Operator</span>
+            </button>
+
+            <button
+              type="button"
+              class="role-preview-option"
+              data-preview-role="VIEWER"
+            >
+              <span>👁️</span>
+              <span>User / Viewer</span>
+            </button>
+          </div>
+
+          <p id="rolePreviewMessage" class="role-preview-message">
+            Select a role to test its permissions.
+          </p>
         </div>
 
         <div class="settings-menu-section">
@@ -121,15 +163,6 @@
             Project Home
           </a>
 
-          <a href="/operations" class="settings-menu-item">
-            <span>▦</span>
-            NOC Workspace
-          </a>
-
-          <a href="/admin" class="settings-menu-item">
-            <span>⚙</span>
-            User Management
-          </a>
         </div>
 
         <div class="settings-menu-section">
@@ -225,16 +258,18 @@
               <h2>Incident Registry</h2>
               <p>Search, filter, and inspect incident evidence.</p>
             </div>
-            <button
-              id="analyzePendingBtn"
-              class="analysis-action"
-              type="button"
-            >
-              ◈ Analyze Pending
-            </button>
-            <span class="refresh-label">
-              Auto-refresh · 5s
-            </span>
+            <div class="panel-heading-actions">
+              <span class="refresh-label">
+                Auto-refresh · 5s
+              </span>
+              <button
+                id="analyzePendingBtn"
+                class="analysis-action"
+                type="button"
+              >
+                ◈ Analyze Pending
+              </button>
+            </div>
           </div>
 
           <div class="toolbar">

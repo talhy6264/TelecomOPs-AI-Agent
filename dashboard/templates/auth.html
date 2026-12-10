@@ -67,14 +67,13 @@
         </div>
       {% endif %}
 
-      {% if mode == "login" and request.args.get("registered") == "pending" %}
+      {% if mode == "login" and request.args.get("registered") == "active" %}
         <div class="notice" role="status">
-          Account created successfully.
-          Your account is awaiting administrator approval.
+          Account created successfully. You can now sign in.
         </div>
       {% elif mode == "login" and request.args.get("status") == "pending" %}
         <div class="notice" role="status">
-          Your account is awaiting administrator approval.
+          Your account is pending. Contact your system administrator.
         </div>
       {% endif %}
 

@@ -97,89 +97,39 @@ def current_account():
     return user
 
 
+def effective_role(user):
+    """
+    Return the role currently being tested.
+    The actual role stored in SQLite never changes.
+    """
+
+    if not user:
+        return None
+
+    actual_role = user["role"]
+
+    # Only privileged accounts may preview other roles.
+    if actual_role not in ("OWNER", "ADMIN"):
+        return actual_role
+
+    preview = session.get("role_preview")
+
+    if preview in ("OPERATOR", "VIEWER"):
+        return preview
+
+    return actual_role
+
+
 def permission_allowed(user, permission):
     if not user:
         return False
 
-    role = user["role"]
+    role = effective_role(user)
 
     permissions = {
         "view_noc": set(ROLES),
         "generate": {"OWNER", "ADMIN", "OPERATOR"},
         "analyze": {"OWNER", "ADMIN", "OPERATOR"},
-        "manage_users": {"OWNER", "ADMIN"},
-        "manage_admins": {"OWNER"},
     }
 
     return role in permissions.get(permission, set())
-
-
-def update_account(actor, target_id, role, approved):
-    """Change a user's permissions transactionally."""
-
-    if role not in ROLES:
-        raise ValueError("Invalid role.")
-
-    if not permission_allowed(actor, "manage_users"):
-        raise PermissionError("Insufficient permissions.")
-
-    with closing(connection()) as db:
-        db.execute("BEGIN IMMEDIATE")
-
-        try:
-            target = db.execute("""
-                SELECT id, role
-                FROM local_users
-                WHERE id = ?
-            """, (target_id,)).fetchone()
-
-            if not target:
-                raise ValueError("Account not found.")
-
-            if target["role"] == "OWNER":
-                raise PermissionError(
-                    "Owner account cannot be modified here."
-                )
-
-            if target_id == actor["id"]:
-                raise PermissionError(
-                    "You cannot modify your own account here."
-                )
-
-            if actor["role"] == "ADMIN":
-                if target["role"] == "ADMIN":
-                    raise PermissionError(
-                        "Admins cannot modify other admins."
-                    )
-
-                if role not in ("OPERATOR", "VIEWER"):
-                    raise PermissionError(
-                        "Only Owner can assign Admin."
-                    )
-
-            db.execute("""
-                UPDATE local_users
-                SET role = ?,
-                    is_approved = ?,
-                    auth_version = auth_version + 1
-                WHERE id = ?
-            """, (role, int(bool(approved)), target_id))
-
-            db.commit()
-
-        except Exception:
-            db.rollback()
-            raise
-
-
-def list_accounts():
-    with closing(connection()) as db:
-        return [
-            dict(row)
-            for row in db.execute("""
-                SELECT id, full_name, email,
-                       role, is_approved, created_at
-                FROM local_users
-                ORDER BY is_approved ASC, id DESC
-            """)
-        ]

@@ -234,6 +234,14 @@ h2 { font-size: 17px; margin: 0 0 7px; }
 
 .refresh-label { color: var(--muted); font-size: 11px; }
 
+.panel-heading-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  margin-left: auto;
+}
+
 .toolbar {
   display: flex;
   align-items: center;
@@ -1300,5 +1308,78 @@ html[data-theme="dark"] .analysis-action {
 
 html[data-theme="dark"] .analysis-action:hover {
   background: #205149;
+}
+
+/* TelecomOps - Role Preview Mode */
+
+#rolePreviewSection[hidden] {
+  display: none !important;
+}
+
+.role-preview-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.role-preview-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.role-preview-option:hover {
+  background: var(--surface-alt);
+}
+
+.role-preview-option:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.role-preview-option.active {
+  background: #e1f4ef;
+  border-color: #087f75;
+  color: #087f75;
+}
+
+.role-preview-message {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.role-preview-banner {
+  padding: 11px 16px;
+  background: #fff2d7;
+  border: 1px solid #e3bc71;
+  border-radius: 10px;
+  color: #805518;
+  font-size: 12px;
+  font-weight: 650;
+  margin-bottom: 16px;
+}
+
+html[data-theme="dark"] .role-preview-option.active {
+  background: #17473f;
+  border-color: #2dd4bf;
+  color: #8bf1db;
+}
+
+html[data-theme="dark"] .role-preview-banner {
+  background: #40321c;
+  border-color: #a58040;
+  color: #ffd99a;
 }
 
