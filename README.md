@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/branding/telecomops-logo.webp" alt="TelecomOps AI Agent logo" width="600" />
 
-  # TelecomOps AI Agent
+  # TelecomOps AI Agent/NOC Dashboard
 
   **AI-assisted network incident management · Local LLM diagnostics · Durable automation**
 
