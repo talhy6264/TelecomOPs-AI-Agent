@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/branding/telecomops-logo.webp" alt="TelecomOps AI Agent logo" width="600" />
 
-  # TelecomOps AI Agent
+  # TelecomOps AI Agent/NOC Dashboard
 
   **AI-assisted network incident management · Local LLM diagnostics · Durable automation**
 
@@ -124,6 +124,8 @@ Never commit SMTP app passwords, API tokens, account records, signing keys, `.en
 - Developed and iterated on the authenticated NOC dashboard, search/filter interfaces, and light/dark UI.
 - Designed machine-to-machine notification APIs and a scheduled n8n/Gmail alert workflow for subsequent verification.
 - Tested local job processing, investigated Windows process/SQLite issues, and documented operational safeguards.
+- Build CI/CD Pipelines through Jenkins and GitHub Webhook trigger.
+- 
 
 ## Development and verification status
 
