@@ -7,27 +7,27 @@ pipeline {
     stages {
         stage('Install') {
             steps {
-                bat 'npm install'
+                sh 'npm install'
                 echo 'All Dependencies Install'
             }
         }
 
         stage('Test') {
             steps {
-                bat 'npm run test'
+                sh 'npm run test'
                 echo 'All Tests Successfull'
             }
         }
 
         stage('Build') {
             steps {
-                bat 'npm run build'
+                sh 'npm run build'
             }
         }
 
         stage('Deploy') {
             steps {
-                bat 'npx vercel --prod --yes --token=%NOC_TOKEN%'
+                sh 'npx vercel --prod --yes --token=$NOC_TOKEN'
             }
         }
     }
