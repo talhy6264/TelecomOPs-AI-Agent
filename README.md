@@ -124,6 +124,8 @@ Never commit SMTP app passwords, API tokens, account records, signing keys, `.en
 - Developed and iterated on the authenticated NOC dashboard, search/filter interfaces, and light/dark UI.
 - Designed machine-to-machine notification APIs and a scheduled n8n/Gmail alert workflow for subsequent verification.
 - Tested local job processing, investigated Windows process/SQLite issues, and documented operational safeguards.
+- Build CI/CD Pipelines through Jenkins and GitHub Webhook trigger.
+- 
 
 ## Development and verification status
 
