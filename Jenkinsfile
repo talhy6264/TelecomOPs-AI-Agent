@@ -8,26 +8,19 @@ pipeline {
     tools {
         nodejs 'node20'
     }
+
     stages {
         stage('Install') {
             steps {
                 sh 'npm install'
-            }
-        }
-        // ... your Test, Build, Deploy stages
-    }
-    stages {
-        stage('Install') {
-            steps {
-                sh 'npm install'
-                echo 'All Dependencies Install'
+                echo 'All Dependencies Installed'
             }
         }
 
         stage('Test') {
             steps {
                 sh 'npm run test'
-                echo 'All Tests Successfull'
+                echo 'All Tests Successful'
             }
         }
 
@@ -39,7 +32,7 @@ pipeline {
 
         stage('Deploy') {
             steps {
-                sh 'npx vercel --prod --yes --token=$NOC_TOKEN'
+                sh 'npx vercel --prod --yes --token="$NOC_TOKEN"'
             }
         }
     }
