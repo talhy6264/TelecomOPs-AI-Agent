@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/branding/telecomops-logo.webp" alt="TelecomOps AI Agent logo" width="600" />
 
-  # TelecomOps AI Agent/NOC Dashboard
+  # TelecomOps AI Agent/NOC Dashboard/Vercel/n8n/Jenkins
 
   **AI-assisted network incident management · Local LLM diagnostics · Durable automation**
 
