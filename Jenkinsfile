@@ -4,6 +4,18 @@ pipeline {
     environment {
         NOC_TOKEN = credentials('vercel_token')
     }
+
+    tools {
+        nodejs 'node20'
+    }
+    stages {
+        stage('Install') {
+            steps {
+                sh 'npm install'
+            }
+        }
+        // ... your Test, Build, Deploy stages
+    }
     stages {
         stage('Install') {
             steps {
